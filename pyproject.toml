@@ -22,9 +22,9 @@ classifiers = [
 ]
 dynamic = [ "version" ]
 dependencies = [
-  "cryptography~=50.0",
+  "cryptography~=51.0",
   "meltano>=3.7",
-  "snowflake-connector-python>=4.7,<5",
+  "snowflake-connector-python>=4.7,<6",
   "typing-extensions>=4.15; python_full_version<'3.12'",
 ]
 [[project.maintainers]]
